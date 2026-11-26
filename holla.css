@@ -1,0 +1,264 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    color: #4c545d;
+    background-color: white;
+}
+p {
+    color: #9fabb2;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+.header {
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+    padding: 70px 20px;
+}
+
+.logo{
+    margin-bottom: 25px;
+}
+.logo img{
+    width: 80px;
+    height: auto;
+}
+.header p{
+    max-width: 550px;
+    margin: auto;
+}
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+.ios,.mac {
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 13px;
+    box-shadow: 0 5px 12px #00000020;
+}
+.ios {
+    background-color: #26baa4;
+}
+.mac {
+    background-color: #6173ff;
+}
+.btn:hover{
+    opacity: 0.8;
+}
+.track {
+    text-align: center;
+    padding: 0 20px;
+    margin-bottom: 60px;
+}
+
+.track {
+    padding: 20px 0 100px;
+}
+
+.trackcontent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 70px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.computer {
+    width: 60%;
+}
+
+.computer img {
+    width: 100%;
+}
+
+.features {
+    width: 35%;
+}
+
+.features div {
+    margin-bottom: 35px;
+}
+
+.features p {
+    font-size: 13px;
+}
+
+.features {
+    width: 35%;
+}
+
+.features div {
+    margin-bottom: 35px;
+}
+
+.features p {
+    font-size: 13px;
+}
+.access {
+    text-align: center;
+    padding: 20px 20px 100px;
+}
+
+.devices {
+    max-width: 600px;
+    margin: auto;
+}
+.devices img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.work {
+    width: 100%;
+    padding: 50px;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.title h2 {
+    margin-bottom: 15px;
+}
+
+.workcontent {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+}
+
+.workbox {
+    width: 300px;
+}
+
+.featicon {
+    height: 50px;
+    margin-bottom: 25px;
+}
+
+.featicon img {
+    width: 35px;
+    height: 35px;
+}
+
+.workbox h3 {
+    margin-bottom: 15px;
+}
+
+.workbox p {
+    font-size: 14px;
+    color: #9fabb2;
+    line-height: 1.5;
+}
+.companies {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 80px auto;
+    width: 90%;
+}
+
+.companies img {
+    width: 120px;
+    height: auto;
+}
+@media (max-width:760px){
+    .header{
+        padding: 50px 20px 80px;
+    }
+    .header h1{
+        font-size: 25px;
+    }
+    .header p{
+        font-size: 14px;
+    }
+    .buttons{
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+    }
+    .buttons .ios,.mac{
+        width: 100%;
+        max-width: 300px;
+    }
+    .track{
+        padding: 20px 20px 80px;
+    }
+    .trackcontent{
+        flex-direction: column;
+        gap: 50px;
+    }
+    .computer{
+        width: 100%;
+    }
+    .features{
+        width: 100%;
+        text-align: center;
+    }
+    .features div{
+        margin-bottom: 40px;
+    }
+    .access{
+        padding: 20px 20px 80px;
+    }
+    .devices{
+        width: 100%;
+    }
+    .devices img{
+        width: 100%;
+    }
+    .work{
+        padding: 20px;
+    }
+    .workcontent{
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+    }
+    .workbox{
+        width: 100%;
+        max-width: 350px;
+    }
+    .workbox p{
+        font-size: 13px;
+    }
+    .companies{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 40px;
+        margin: 50px auto 80px;
+    }
+    .companies img{
+        width: 100px;
+    }
+    .download{
+        padding: 0 20px 80px;
+    }
+    
+}
